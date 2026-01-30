@@ -1,0 +1,46 @@
+[
+  {
+    "id": "b8be9890-13ec-496f-87c3-97efacccc4e5",
+    "titulo": "Preparar proyecto nuevo",
+    "descripcion": "Definir estructura de proyecto",
+    "fecha_limite": "2026-01-29",
+    "prioridad": "alta",
+    "etiquetas": [],
+    "estado": "completada",
+    "fecha_creacion": "2026-01-28T14:13:59.887703"
+  },
+  {
+    "id": "be162709-c03c-4480-9dbe-15981ec23254",
+    "titulo": "Documentación",
+    "descripcion": "Prepara documento para la documentación",
+    "fecha_limite": "2026-01-29",
+    "prioridad": "media",
+    "etiquetas": [],
+    "estado": "completada",
+    "fecha_creacion": "2026-01-28T14:14:29.820384"
+  },
+  {
+    "id": "bb4c7b56-e125-4555-8323-7f0d0da3feac",
+    "titulo": "Presencial",
+    "descripcion": "Presencial Python",
+    "fecha_limite": null,
+    "prioridad": "alta",
+    "etiquetas": [
+      "llevar cheatsheet"
+    ],
+    "estado": "pendiente",
+    "fecha_creacion": "2026-01-28T14:50:45.771772"
+  },
+  {
+    "id": "c61150d5-c44d-4dab-9553-b8fb09074dee",
+    "titulo": "Búsqueda de imágenes",
+    "descripcion": "Buscar png para la web",
+    "fecha_limite": "2026-01-30",
+    "prioridad": "media",
+    "etiquetas": [
+      "png"
+    ],
+    "estado": "pendiente",
+    "fecha_creacion": "2026-01-28T15:33:31.944721"
+  }
+]
